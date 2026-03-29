@@ -1,0 +1,17 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/rebs/maske/maske"
+	"$bumpmap" "models\rebs\maske/maske_n"
+	$nocull "1"
+	"$nodecal" "1"
+	"$halflambert" 1
+	"$colorfix" "{255 255 255}"
+	"Proxies"
+	{
+		"Equals"
+		{
+			srcVar1 $colorfix
+			resultVar $color
+		}
+	}
+}
